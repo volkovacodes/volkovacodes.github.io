@@ -8,7 +8,7 @@ author:
 date: "2025-05-01"
 categories: [lobbying, regulations, bureaucrats]
 image: featured.png
-description: "Reject and Resubmit, The Journal of Finance"
+description: "Revise and Resubmit, The Journal of Finance"
 ---
 
 
@@ -23,8 +23,9 @@ description: "Reject and Resubmit, The Journal of Finance"
 
 
 <p style="text-align:left; font-style:italic; font-size:16px; padding:10px;">
+Brattle Group FIRN Best Paper Award 2026.<br>
 Best Paper Award, Lake District Workshop in Corporate Finance 2026.<br>
-Presented at AFA 2027 (expected), EFA, CICF, Lake District Workshop in Corporate Finance, FIRS, EFMA, Future of Financial Information Conference, Aarhus Workshop on Strategic Interaction in Corporate Finance, Politics in Finance Conference (Georgetown), HKU Summer Finance Conference, Sydney Banking and Financial Stability Conference, Essex University, Manchester University, Lancaster University, McGill University, and University of Illinois Urbana-Champaign.
+Presented at AFA 2027 (expected), EFA, CICF, Lake District Workshop in Corporate Finance, FIRN Annual Conference, FIRS, EFMA, Future of Financial Information Conference, Aarhus Workshop on Strategic Interaction in Corporate Finance, Politics in Finance Conference (Georgetown), HKU Summer Finance Conference, Sydney Banking and Financial Stability Conference, Essex University, Manchester University, Lancaster University, McGill University, and University of Illinois Urbana-Champaign.
 </p>
 
 ## Abstract

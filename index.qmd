@@ -48,6 +48,11 @@ css: styles.css
 ::: {.news-list}
 
 ::: {.news-item}
+<span class="news-date">Nov 2026</span>
+🏆 [Lobbying Congress versus Agencies](research/lobby/index.qmd), with Michelle Lowry, won the Brattle Group FIRN Best Paper Award at the [FIRN Annual Conference](uploads/conferences/2026/firn-annual.pdf).
+:::
+
+::: {.news-item}
 <span class="news-date">Oct 2026</span>
 🏆 [Regulatory Fragmentation](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13423) (with Joseph Kalmenovitz and Michelle Lowry) won the HKU Best Publication Award in Governance and Sustainability, one of two inaugural awards selected from 400 eligible publications and [announced](https://www.hkubs.hku.hk/media/press-release/hku-business-school-honours-inaugural-winners-of-the-hku-best-publication-award-in-governance-and-sustainability/) at the 4th HKU Governance and Sustainability Conference.
 :::
@@ -168,7 +173,7 @@ css: styles.css
 <p style="color: darkred; font-weight: bold; font-style: italic;">Revise and Resubmit at The Journal of Finance</p>
 
 
-<p style="font-style: italic; font-size: 0.9rem;"><em>Best Paper Award, Lake District Workshop in Corporate Finance 2026</em><br>Presented at AFA 2027 (expected), EFA, CICF, Lake District Workshop in Corporate Finance, FIRS, EFMA, Future of Financial Information Conference, Aarhus Workshop on Strategic Interaction in Corporate Finance, Politics in Finance Conference (Georgetown), HKU Summer Finance Conference, Sydney Banking and Financial Stability Conference, Essex University, Manchester University, Lancaster University, McGill University, and University of Illinois Urbana-Champaign.</p>
+<p style="font-style: italic; font-size: 0.9rem;"><em>Brattle Group FIRN Best Paper Award 2026</em><br><em>Best Paper Award, Lake District Workshop in Corporate Finance 2026</em><br>Presented at AFA 2027 (expected), EFA, CICF, Lake District Workshop in Corporate Finance, FIRN Annual Conference, FIRS, EFMA, Future of Financial Information Conference, Aarhus Workshop on Strategic Interaction in Corporate Finance, Politics in Finance Conference (Georgetown), HKU Summer Finance Conference, Sydney Banking and Financial Stability Conference, Essex University, Manchester University, Lancaster University, McGill University, and University of Illinois Urbana-Champaign.</p>
 
 <div class="btn-links">
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5006884" class="btn btn-outline-primary" target="_blank">SSRN PDF (Free Access)</a>
@@ -212,7 +217,7 @@ css: styles.css
 
 <p style="color: darkred; font-weight: bold; font-style: italic;"><span class="award-highlight">Brattle Group Prize (Distinguished paper)</span>, The Journal of Finance (2025)</p>
 
-<p><em>Best paper award at FMARC conference</em><br><em>Best paper award at CAFM conference</em></p>
+<p><em>HKU Best Publication Award in Governance and Sustainability</em><br><em>Best paper award at FMARC conference</em><br><em>Best paper award at CAFM conference</em></p>
 
 <p style="font-style: italic; font-size: 0.9rem;">Presented at AFA, Future of Financial Information Conference, FIRN, APRCF Conference, Copenhagen Business School, the Federal Reserve, George Mason University, University of Rochester, Boston College, University of Toronto, University of Melbourne, University of Washington, Wayne State University, Florida International University, University of Bath, University of Bristol.</p>
 
