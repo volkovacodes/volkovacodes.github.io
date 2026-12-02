@@ -32,3 +32,7 @@ description: "Working paper. CEPR Discussion Paper 21352; CESifo Working Paper 1
 - ANU RSFAS Summer Research Camp
 
 <a href="https://theconversation.com/how-businesses-with-ties-to-jeffrey-epstein-saw-norms-and-even-share-prices-suffer-283097" target="_blank">Discussed in The Conversation</a>
+
+## Abstract
+
+Who benefits from elite connections? We use the Epstein Files to reconstruct contacts between Jeffrey Epstein and directors of U.S. public companies. Firms with connected directors experience more misconduct incidents. Misconduct rises after a director's first contact, within firms and within directors, especially when emails indicate closer ties. When the connections became public in January 2026, investors penalized firms covered in the news. We find no benefits to firms or professional gains for directors. Instead, directors obtained non-pecuniary benefits such as hospitality, status, and non-profit board seats. Elite connections thus appear to serve directors' private interests at their firms' expense.
