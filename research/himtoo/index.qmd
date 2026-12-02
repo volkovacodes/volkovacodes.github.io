@@ -1,0 +1,34 @@
+---
+title: "Him Too? Analyzing the Effects of Epstein Connections"
+author:
+  - name: Marina Gertsberg
+    equal-contributor: true
+  - name: Michaela Pagel
+    equal-contributor: true
+  - name: Ekaterina Volkova
+    equal-contributor: true
+date: "2026-03-01"
+categories: [Epstein files, corporate governance, social norms]
+image: featured.png
+description: "Working paper. CEPR Discussion Paper 21352; CESifo Working Paper 12580"
+---
+
+<p style="text-align:center; font-style:italic;">Best Paper Award, VICIF 2026</p>
+
+<div class="btn-links" style="margin: 1.5rem 0;">
+<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6482832" class="btn btn-outline-primary" target="_blank">SSRN PDF (Free Access)</a>
+</div>
+
+![](featured.png){.featured-image fig-align="center"}
+
+### Presentations
+
+*Presented at:*
+
+- AEA 2027 (expected)
+- NBER Summer Institute Corporate Finance
+- VICIF 2026
+- NUS RMI Risk Management Conference
+- ANU RSFAS Summer Research Camp
+
+<a href="https://theconversation.com/how-businesses-with-ties-to-jeffrey-epstein-saw-norms-and-even-share-prices-suffer-283097" target="_blank">Discussed in The Conversation</a>

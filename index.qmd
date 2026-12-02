@@ -59,7 +59,7 @@ css: styles.css
 
 ::: {.news-item}
 <span class="news-date">Jul 2026</span>
-🏆 [Him Too? Analyzing the Effects of Epstein Connections](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6482832), with Marina Gertsberg and Michaela Pagel, won the Best Paper Award at the [VICIF 2026](uploads/conferences/2026/vicif.pdf) conference.
+🏆 [Him Too? Analyzing the Effects of Epstein Connections](research/himtoo/index.qmd), with Marina Gertsberg and Michaela Pagel, won the Best Paper Award at the [VICIF 2026](uploads/conferences/2026/vicif.pdf) conference.
 :::
 
 ::: {.news-item}
@@ -147,14 +147,15 @@ css: styles.css
 
 ::: {.stream-item}
 ::: {.stream-item-content}
-### [Him Too? Analyzing the Effects of Epstein Connections](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6482832)
+### [Him Too? Analyzing the Effects of Epstein Connections](research/himtoo/index.qmd)
 
 <p class="research-meta">Marina Gertsberg, Michaela Pagel, <strong>Ekaterina Volkova</strong> · March 2026 </p>
 
-<p style="font-style: italic; font-size: 0.9rem;"><em>Best Paper Award, VICIF 2026</em><br>Presented at NBER Summer Institute Corporate Finance, VICIF, NUS RMI Risk Management Conference, and AEA 2027 (expected).</p>
+<p style="font-style: italic; font-size: 0.9rem;"><em>Best Paper Award, VICIF 2026</em><br>Presented at AEA 2027 (expected), NBER Summer Institute Corporate Finance, VICIF, NUS RMI Risk Management Conference, and ANU RSFAS Summer Research Camp.<br><a href="https://theconversation.com/how-businesses-with-ties-to-jeffrey-epstein-saw-norms-and-even-share-prices-suffer-283097" target="_blank">Discussed in The Conversation</a></p>
 
 <div class="btn-links">
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6482832" class="btn btn-outline-primary" target="_blank">SSRN PDF (Free Access)</a>
+<a href="research/himtoo/index.qmd" class="btn btn-outline-primary">More information...</a>
 </div>
 :::
 ::: {.stream-item-image}
