@@ -193,7 +193,7 @@ css: styles.css
 
 <p style="color: darkred; font-weight: bold; font-style: italic;">Conditionally Accepted at American Economic Journal, Applied Economics</p>
 
-<p style="font-style: italic; font-size: 0.9rem;"><em>The Brattle Group FIRN Best Paper Award</em><br>Presented at EFA, AEA and NBER SI, Boston College, the Center for Equitable Growth, Columbia University, the Department of Justice Antitrust Division, Emory University, the Stigler Center, University of Melbourne, and University of Warwick.<br><a href="https://www.promarket.org/2023/09/05/antitrust-enforcement-increases-economic-activity/">Summary at Promarket</a></p>
+<p style="font-style: italic; font-size: 0.9rem;"><em>The Brattle Group FIRN Best Paper Award 2024</em><br>Presented at EFA, AEA and NBER SI, Boston College, the Center for Equitable Growth, Columbia University, the Department of Justice Antitrust Division, Emory University, the Stigler Center, University of Melbourne, and University of Warwick.<br><a href="https://www.promarket.org/2023/09/05/antitrust-enforcement-increases-economic-activity/">Summary at Promarket</a></p>
 
 <div class="btn-links">
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4539741" class="btn btn-outline-primary" target="_blank">SSRN PDF (Free Access)</a>

@@ -19,7 +19,7 @@ description: "Conditionally Accepted at American Economic Journal, Applied Econo
 
 <p style="color:darkred; text-align:center; font-weight:bold; font-style:italic;">Conditionally Accepted at American Economic Journal, Applied Economics</p>
 
-<p style="color:darkred; text-align:center; font-style:italic;">The Brattle Group FIRN Best Paper Award</p>
+<p style="color:darkred; text-align:center; font-style:italic;">The Brattle Group FIRN Best Paper Award 2024</p>
 
 <div class="btn-links" style="margin: 1.5rem 0;">
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4539741" class="btn btn-outline-primary" target="_blank">SSRN PDF (Free Access)</a>
