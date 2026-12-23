@@ -31,7 +31,10 @@ description: "Working paper. CEPR Discussion Paper 21352; CESifo Working Paper 1
 - NUS RMI Risk Management Conference
 - ANU RSFAS Summer Research Camp
 
-<a href="https://theconversation.com/how-businesses-with-ties-to-jeffrey-epstein-saw-norms-and-even-share-prices-suffer-283097" target="_blank">Discussed in The Conversation</a>
+### Media Coverage
+
+- [The Conversation](https://theconversation.com/how-businesses-with-ties-to-jeffrey-epstein-saw-norms-and-even-share-prices-suffer-283097){target="_blank"}
+- [MarketWatch](https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea){target="_blank"}
 
 ## Abstract
 

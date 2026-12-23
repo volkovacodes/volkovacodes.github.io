@@ -151,7 +151,7 @@ css: styles.css
 
 <p class="research-meta">Marina Gertsberg, Michaela Pagel, <strong>Ekaterina Volkova</strong> · March 2026 </p>
 
-<p style="font-style: italic; font-size: 0.9rem;"><em>Best Paper Award, VICIF 2026</em><br>Presented at AEA 2027 (expected), NBER Summer Institute Corporate Finance, VICIF, NUS RMI Risk Management Conference, and ANU RSFAS Summer Research Camp.<br><a href="https://theconversation.com/how-businesses-with-ties-to-jeffrey-epstein-saw-norms-and-even-share-prices-suffer-283097" target="_blank">Discussed in The Conversation</a></p>
+<p style="font-style: italic; font-size: 0.9rem;"><em>Best Paper Award, VICIF 2026</em><br>Presented at AEA 2027 (expected), NBER Summer Institute Corporate Finance, VICIF, NUS RMI Risk Management Conference, and ANU RSFAS Summer Research Camp.<br>Media coverage in <a href="https://theconversation.com/how-businesses-with-ties-to-jeffrey-epstein-saw-norms-and-even-share-prices-suffer-283097" target="_blank">The Conversation</a> and <a href="https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea" target="_blank">MarketWatch</a></p>
 
 <div class="btn-links">
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6482832" class="btn btn-outline-primary" target="_blank">SSRN PDF (Free Access)</a>
